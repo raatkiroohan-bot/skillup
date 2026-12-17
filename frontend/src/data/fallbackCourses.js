@@ -12,7 +12,7 @@ export const fallbackCourses = [
     "language": "English + Hindi",
     "isFeatured": true,
     "isBestSeller": true,
-    "thumbnail": "/api/images/performance-marketing-mastery.jpg",
+    "thumbnail": "/images/performance-marketing-mastery.jpg",
     "instructor": {
       "name": "Rohit Malhotra",
       "role": "Performance Marketing Lead, ex-agency",
@@ -78,7 +78,7 @@ export const fallbackCourses = [
     "instructor": {
       "name": "Priya Sharma",
       "role": "Google Ads Specialist",
-      "avatar": "/api/images/instructor-priya-sharma.jpg",
+      "avatar": "/images/instructor-priya-sharma.jpg",
       "bio": "Certified Google Ads trainer who has managed ₹5 crore+ in ad spend for e-commerce brands."
     },
     "description": "A hands-on bootcamp for absolute beginners. Set up your first Search and Display campaigns, master keyword research, write ads that convert, and optimise for real ROI — with live account walkthroughs.",
@@ -312,7 +312,7 @@ export const fallbackCourses = [
     "language": "English",
     "isFeatured": false,
     "isBestSeller": false,
-    "thumbnail": "/api/images/business-growth-entrepreneurship.jpg",
+    "thumbnail": "/images/business-growth-entrepreneurship.jpg",
     "instructor": {
       "name": "Vikram Kapoor",
       "role": "Founder & Business Coach",
@@ -369,7 +369,7 @@ export const fallbackCourses = [
     "language": "English + Hindi",
     "isFeatured": true,
     "isBestSeller": false,
-    "thumbnail": "/api/images/graphic-design-figma-photoshop.jpg",
+    "thumbnail": "/images/graphic-design-figma-photoshop.jpg",
     "instructor": {
       "name": "Sana Sheikh",
       "role": "Brand Designer",
@@ -549,7 +549,7 @@ export const fallbackCourses = [
     "instructor": {
       "name": "Priya Sharma",
       "role": "Google Ads Specialist",
-      "avatar": "/api/images/instructor-priya-sharma.jpg",
+      "avatar": "/images/instructor-priya-sharma.jpg",
       "bio": "Certified Google Ads trainer who has managed ₹5 crore+ in ad spend for e-commerce brands."
     },
     "description": "Rank on Google and grow traffic that compounds. Keyword research, on-page SEO, technical basics, content planning and link building — with templates you can reuse for any website or client.",
