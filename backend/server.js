@@ -1,4 +1,5 @@
 require('dotenv').config();
+const path = require('path');
 const express = require('express');
 const cors = require('cors');
 const { connectDB, isConnected } = require('./config/db');
@@ -6,6 +7,7 @@ const { errorHandler, notFound } = require('./middleware/errorHandler');
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use('/api/images', express.static(path.join(__dirname, 'public', 'images')));
 let dbPromise;
 function ensureDb() {
   if (!dbPromise) dbPromise = connectDB();
